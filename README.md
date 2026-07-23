@@ -1,17 +1,58 @@
-Causal Machine Learning for Maternal Health Outcomes
+# Causal Machine Learning for Maternal Health Outcomes
 
-Overview
-This repository demonstrates a reproducible workflow for estimating heterogeneous treatment effects using causal machine learning methods in observational maternal health data.
+## Overview
 
-The analytical framework combines propensity score weighting, machine learning, and interpretable treatment effect estimation to evaluate variation in clinical outcomes across patient subgroups.
+This repository demonstrates a reproducible causal machine learning workflow for estimating heterogeneous treatment effects (HTEs) in observational maternal and infant health research. The project integrates propensity score weighting, machine learning, and causal inference methods to evaluate how treatment effects vary across patient subgroups.
 
-Research Question
-How does cesarean delivery influence maternal and infant outcomes, and which patient subgroups experience the greatest differences in treatment effects?
+> **Note:** The original PRAMS dataset cannot be shared because it is distributed under a CDC Data Use Agreement. This repository provides the analytical workflow and will include simulated data for demonstration purposes.
 
-Methods
-Propensity score estimation
-Stabilized inverse probability weighting
-X-Learner
-Gradient boosting (XGBoost)
-Covariate balance assessment
-Conditional average treatment effect estimation
+---
+
+## Research Question
+
+How does cesarean delivery influence maternal and infant health outcomes, and which patient populations experience the greatest differences in treatment effects?
+
+---
+
+## Methods
+
+- Data preprocessing and feature engineering
+- Propensity score estimation
+- Stabilized inverse probability of treatment weighting (IPTW)
+- Covariate balance assessment
+- X-Learner for heterogeneous treatment effect estimation
+- XGBoost for outcome modeling
+- Subgroup analyses
+- Publication-quality visualizations
+
+---
+
+## Repository Structure
+
+```
+code/
+data/
+figures/
+results/
+docs/
+```
+
+---
+
+## Software
+
+- R
+- xgboost
+- WeightIt
+- cobalt
+- survey
+- tidyverse
+- ggplot2
+
+---
+
+## Author
+
+**Emmanuel U. Azu**  
+Doctoral Researcher in Biostatistics  
+Georgia Southern University
